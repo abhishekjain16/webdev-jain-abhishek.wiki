@@ -1,8 +1,3 @@
-Welcome to the webdev-jain-abhishek wiki!
-
-
-# Webdev Jain Abhishek
-
 ## About Me
 My name is Abhishek Jain. Currently, I am pursuing Masters of Science in Comouter Science at Northeastern University.
 Previously, I have worked on many Web applications which were built on Ruby on Rails.
